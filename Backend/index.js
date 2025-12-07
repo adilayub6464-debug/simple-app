@@ -1,6 +1,6 @@
 const express = require('express');
 const app = express();
-const PORT = 3000;
+const PORT = 5000;
 
 app.get('/api/message', (req, res) => {
   res.json({ message: "Hello from Backend" });
