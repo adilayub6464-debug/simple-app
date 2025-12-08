@@ -3,7 +3,7 @@ const app = express();
 const PORT = 5000;
 
 app.get('/api/message', (req, res) => {
-  res.json({ message: "Hello from Backend" });
+  res.json({ message: "Hello From Backend" });
 });
 
 app.listen(PORT, () => {
